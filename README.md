@@ -1,70 +1,77 @@
-<!-- Header banner -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7F00FF,100:E100FF&height=180&section=header&text=Shanu%20Kumari&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=MERN%20Stack%20Developer%20%7C%20React%20Enthusiast&descAlignY=56&descSize=18" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,100:0B3D0B&height=200&section=header&text=SHANU%20KUMARI&fontSize=52&fontColor=39FF14&animation=twinkling&fontAlignY=38&desc=%3E_%20Full%20Stack%20MERN%20Developer&descAlignY=58&descSize=18&descColor=C9D1D9" width="100%"/>
 
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=C77DFF&center=true&vCenter=true&width=600&lines=Hi+%F0%9F%91%8B+I'm+Shanu+Kumari;MERN+Stack+Developer+from+India+%F0%9F%87%AE%F0%9F%87%B3;I+build+clean+%26+responsive+web+apps;Always+learning+something+new+%F0%9F%9A%80" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=39FF14&center=true&vCenter=true&width=650&lines=%24+whoami;Shanu+Kumari+%7C+MERN+Stack+Developer;Building+secure+%26+scalable+web+apps;%24+git+push+origin+success" alt="Typing SVG" />
 
 <br/>
 
-<a href="https://www.linkedin.com/in/shanu-kumari-a4627b218/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-<a href="https://shanu-kumari-portfolio.netlify.app"><img src="https://img.shields.io/badge/Portfolio-7F00FF?style=for-the-badge&logo=netlify&logoColor=white"/></a>
-<a href="mailto:shanukum2002@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
-<a href="https://drive.google.com/file/d/1PkXAfHEP1I6xoJF85y7QpR8hGt58c5OL/view?usp=sharing"><img src="https://img.shields.io/badge/Resume-34A853?style=for-the-badge&logo=googledrive&logoColor=white"/></a>
+<a href="https://www.linkedin.com/in/shanu-kumari-a4627b218/"><img src="https://img.shields.io/badge/LinkedIn-000000?style=for-the-badge&logo=linkedin&logoColor=39FF14"/></a>
+<a href="https://shanu-kumari-portfolio.netlify.app"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=googlechrome&logoColor=39FF14"/></a>
+<a href="mailto:shanukum2002@gmail.com"><img src="https://img.shields.io/badge/Email-000000?style=for-the-badge&logo=gmail&logoColor=39FF14"/></a>
+<a href="https://drive.google.com/file/d/1PkXAfHEP1I6xoJF85y7QpR8hGt58c5OL/view?usp=sharing"><img src="https://img.shields.io/badge/Resume-000000?style=for-the-badge&logo=readdotcv&logoColor=39FF14"/></a>
 
 <br/><br/>
-<img src="https://komarev.com/ghpvc/?username=Shanu-Git2002&label=Profile%20Views&color=blueviolet&style=flat-square" />
+<img src="https://komarev.com/ghpvc/?username=Shanu-Git2002&label=VISITORS&color=0B3D0B&style=for-the-badge" />
 
 </div>
 
 ---
 
-### 👩‍💻 About Me
+## `$ cat about_me.js`
 
-- 🎓 **BCA graduate**, trained in Full Stack Web Development at **Masai School**
-- 💻 I build full-stack web apps with **MongoDB, Express, React & Node.js**
-- ⚛️ Love working with **React** — ask me anything about it!
-- 🌱 Currently exploring **TypeScript, Next.js & AI-powered apps**
-- 📍 Based in **Agra, Uttar Pradesh, India**
-- 📫 Reach me at **shanukum2002@gmail.com**
-- ⚡ Fun fact: I'm the one who makes everyone laugh in the team 😄
+```javascript
+const shanu = {
+  role: "MERN Stack Developer",
+  education: ["BCA", "Full Stack Web Development @ Masai School"],
+  location: "Agra, Uttar Pradesh, India",
+  stack: {
+    frontend: ["React", "Redux", "TypeScript", "Tailwind CSS"],
+    backend: ["Node.js", "Express.js"],
+    database: ["MongoDB", "PostgreSQL"],
+    tools: ["Git", "GitHub", "VS Code", "Postman", "Figma"],
+  },
+  currentlyExploring: ["Next.js", "AI-powered apps"],
+  contact: "shanukum2002@gmail.com",
+};
+```
 
 ---
 
-### 🛠️ Tech Stack
+## `$ ls ./tech-stack`
 
 <p align="center">
-<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,redux,tailwind,bootstrap&perline=8" /><br/><br/>
-<img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,postgres,python,git,github,vscode,figma,postman&perline=10" />
+<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,redux,tailwind,bootstrap&theme=dark&perline=8" /><br/><br/>
+<img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,postgres,python,git,github,vscode,figma,postman,linux&theme=dark&perline=11" />
 </p>
 
 ---
 
-### 🚀 Featured Projects
+## `$ cat projects.md`
 
-| Project | Description | Tech |
+| Project | Description | Stack |
 |---|---|---|
-| [🌐 Portfolio](https://github.com/Shanu-Git2002/Portfolio.github.io) | My personal portfolio — who I am & what I build | JavaScript |
-| [⏱️ Time Management System](https://github.com/Shanu-Git2002/Time_management_system) | Set goals and track them to completion | HTML · CSS · JS |
-| [📈 Apollo.io Clone](https://github.com/Shanu-Git2002/Apollo_web_application) | Clone of the Apollo.io sales engagement platform | HTML · CSS · JS |
-| [📄 PDF Page Remover](https://github.com/Shanu-Git2002/PdfPageRemover-) | Remove specific pages from any PDF easily | JavaScript |
+| [`Portfolio`](https://github.com/Shanu-Git2002/Portfolio.github.io) | Personal portfolio website | JavaScript |
+| [`Time_Management_System`](https://github.com/Shanu-Git2002/Time_management_system) | Set goals and track them to completion | HTML · CSS · JS |
+| [`Apollo_Clone`](https://github.com/Shanu-Git2002/Apollo_web_application) | Clone of the Apollo.io sales engagement platform | HTML · CSS · JS |
+| [`PDF_Page_Remover`](https://github.com/Shanu-Git2002/PdfPageRemover-) | Remove specific pages from any PDF | JavaScript |
 
 ---
 
-### 📊 GitHub Stats
+## `$ git log --stats`
 
 <p align="center">
-<img src="https://streak-stats.demolab.com?user=Shanu-Git2002&theme=tokyonight&hide_border=true&border_radius=10" height="170"/>
+<img src="https://streak-stats.demolab.com?user=Shanu-Git2002&background=0D1117&border=39FF14&stroke=39FF14&ring=39FF14&fire=39FF14&currStreakNum=39FF14&sideNums=39FF14&currStreakLabel=39FF14&sideLabels=C9D1D9&dates=8B949E&border_radius=8" height="170"/>
 </p>
 
 ---
 
 <div align="center">
 
-### 💬 "Code. Learn. Repeat." 💜
-
-⭐ If you like my work, drop a star on my repos!
+```bash
+$ echo "Code. Debug. Deploy. Repeat."
+```
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:E100FF,100:7F00FF&height=100&section=footer" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B3D0B,100:000000&height=100&section=footer" width="100%"/>
