@@ -28,10 +28,11 @@ const shanu = {
   stack: {
     frontend: ["React", "Redux", "TypeScript", "Tailwind CSS"],
     backend: ["Node.js", "Express.js"],
-    database: ["MongoDB", "PostgreSQL"],
-    tools: ["Git", "GitHub", "VS Code", "Postman", "Figma"],
+    database: ["MongoDB", "PostgreSQL", "Prisma"],
+    api: ["REST", "GraphQL"],
+    tools: ["Git", "GitHub", "Docker", "VS Code", "Postman", "Figma"],
   },
-  currentlyExploring: ["Next.js", "AI-powered apps"],
+  currentlyBuilding: ["AI agents", "Voice assistants", "GraphQL apps"],
   contact: "shanukum2002@gmail.com",
 };
 ```
@@ -42,19 +43,22 @@ const shanu = {
 
 <p align="center">
 <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,redux,tailwind,bootstrap&theme=dark&perline=8" /><br/><br/>
-<img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,postgres,python,git,github,vscode,figma,postman,linux&theme=dark&perline=11" />
+<img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,postgres,python,git,github,vscode,figma,postman,docker,graphql,prisma,linux&theme=dark&perline=14" />
 </p>
 
 ---
 
 ## `$ cat projects.md`
 
-| Project | Description | Stack |
-|---|---|---|
-| [`Portfolio`](https://github.com/Shanu-Git2002/Portfolio.github.io) | Personal portfolio website | JavaScript |
-| [`Time_Management_System`](https://github.com/Shanu-Git2002/Time_management_system) | Set goals and track them to completion | HTML · CSS · JS |
-| [`Apollo_Clone`](https://github.com/Shanu-Git2002/Apollo_web_application) | Clone of the Apollo.io sales engagement platform | HTML · CSS · JS |
-| [`PDF_Page_Remover`](https://github.com/Shanu-Git2002/PdfPageRemover-) | Remove specific pages from any PDF | JavaScript |
+| Project | Description | Stack | Links |
+|---|---|---|---|
+| `AI_Operating_Assistant` 🆕 | Voice-first AI assistant that runs your computer: opens apps, runs commands, builds full-stack projects, with voice lock & mobile remote | Python · Gemini Live API | [![Code](https://img.shields.io/badge/Code-000000?style=flat-square&logo=github&logoColor=39FF14)](https://github.com/Shanu-Git2002/Ai-operating-assistant) |
+| `Restaurant_Franchise_GraphQL` 🆕 | Full-stack restaurant franchise management app with a GraphQL API | TypeScript · GraphQL · Prisma · Docker | [![Code](https://img.shields.io/badge/Code-000000?style=flat-square&logo=github&logoColor=39FF14)](https://github.com/Shanu-Git2002/restaurant-franchise-graphql) |
+| `3D_Portfolio` 🆕 | Interactive 3D developer portfolio | React · Vite | [![Code](https://img.shields.io/badge/Code-000000?style=flat-square&logo=github&logoColor=39FF14)](https://github.com/Shanu-Git2002/shanu-3d-portfolio) |
+| `Portfolio` | Personal portfolio website | JavaScript | [![Live](https://img.shields.io/badge/Live-39FF14?style=flat-square&logo=netlify&logoColor=black)](https://shanu-kumari-portfolio.netlify.app) [![Code](https://img.shields.io/badge/Code-000000?style=flat-square&logo=github&logoColor=39FF14)](https://github.com/Shanu-Git2002/Portfolio.github.io) |
+| `Apollo_Clone` | Clone of the Apollo.io sales engagement platform | HTML · CSS · JS | [![Live](https://img.shields.io/badge/Live-39FF14?style=flat-square&logo=netlify&logoColor=black)](https://mellow-lamington-8db076.netlify.app/) [![Code](https://img.shields.io/badge/Code-000000?style=flat-square&logo=github&logoColor=39FF14)](https://github.com/Shanu-Git2002/Apollo_web_application) |
+| `Time_Management_System` | Set goals and track them to completion | HTML · CSS · JS | [![Live](https://img.shields.io/badge/Live-39FF14?style=flat-square&logo=netlify&logoColor=black)](https://radiant-cactus-f154a3.netlify.app/) [![Code](https://img.shields.io/badge/Code-000000?style=flat-square&logo=github&logoColor=39FF14)](https://github.com/Shanu-Git2002/Time_management_system) |
+| `PDF_Page_Remover` | Remove specific pages from any PDF | JavaScript | [![Code](https://img.shields.io/badge/Code-000000?style=flat-square&logo=github&logoColor=39FF14)](https://github.com/Shanu-Git2002/PdfPageRemover-) |
 
 ---
 
