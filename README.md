@@ -1,4 +1,4 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,100:0B3D0B&height=200&section=header&text=SHANU%20KUMARI&fontSize=52&fontColor=39FF14&animation=twinkling&fontAlignY=38&desc=%3E_%20Full%20Stack%20MERN%20Developer&descAlignY=58&descSize=18&descColor=C9D1D9" width="100%"/>
+<img src="./banner.svg" width="100%" alt="Shanu Kumari - Full Stack MERN Developer"/>
 
 <div align="center">
 
