@@ -1,4 +1,4 @@
-<img src="./banner.svg" width="100%" alt="Shanu Kumari - Full Stack MERN Developer"/>
+<img src="./banner.svg?v=2" width="100%" alt="Shanu Kumari - Full Stack MERN Developer"/>
 
 <div align="center">
 
